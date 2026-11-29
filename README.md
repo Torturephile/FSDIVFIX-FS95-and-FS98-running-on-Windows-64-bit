@@ -49,3 +49,5 @@ For *FS98*, use [DDrawCompat](https://github.com/narzoul/DDrawCompat) to fix the
 I suggest getting [WinHlp32.EXE](https://github.com/knuth-konrad/winhlp32-on-windows10), as these games need it to display help items, similar to the Learing Center from FS2004 and FSX.
 
 For *FS3.0* all the way up to *FS2002*, including *CFS1* and CFS2*, I prepared a bunch of bug fixes and improvements. They're on the [releases](https://github.com/Torturephile/FSDIVFIX-FS95-and-FS98-running-on-Windows-64-bit/releases) page of this GitHub as Old.Flight.Sim.goodies.zip. They address *FS2002* crashing when exiting the view settings menu since Windows Vista, add a full screen mode resolution changer to *FS95*, improve the hardware renderer of *FS98* and *CFS1*, fix the game controller input issue with some games since Windows Vista, and more.
+
+There is an [FTP mirror](https://mirror.accum.se/mirror/archive/ftp.sunet.se/pub/pc/games/flight-sim/) that contains numerous addons for older flight sims.
